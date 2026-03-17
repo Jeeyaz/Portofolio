@@ -1,0 +1,105 @@
+/* Whole page style */
+body {
+    background-color: #0d0d0d;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Section spacing */
+section {
+    border-bottom: 1px solid gray;
+    padding: 50px;
+}
+
+/* Headings */
+h1 {
+    font-size: 40px;
+    color: #00ffcc;
+}
+
+h2 {
+    color: #00ffcc;
+}
+
+/* Button style */
+button {
+    background-color: #00ffcc;
+    color: black;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: white;
+}
+section {
+    padding: 60px;
+    border-bottom: 1px solid gray;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+section p {
+    max-width: 600px;
+}
+
+#skills {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.skill-box {
+    background-color: #1a1a1a;
+    padding: 15px;
+    border-radius: 10px;
+}
+.skill-box:hover {
+    background-color: #00ffcc;
+    color: black;
+}
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 30px;
+    }
+
+    #skills {
+        flex-direction: column;
+    }
+
+    .skill-box {
+        width: 80%;
+    }
+}
+p {
+    line-height: 1.6;
+}
+
+button {
+    border-radius: 8px;
+}
+p {
+    line-height: 1.6;
+}
+
+button {
+    border-radius: 8px;
+}
+html {
+    scroll-behavior: smooth;
+}
+section:hover {
+    background-color: #111;
+    transition: 0.3s;
+}
